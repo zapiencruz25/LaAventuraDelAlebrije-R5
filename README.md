@@ -1,17 +1,11 @@
 # La aventura del alebrije III: Los tesoros de Oaxaca
 
-Videojuego 2D desarrollado en Unity como proyecto final del módulo Programación de Videojuegos V2 de la UVEG.
+Este proyecto forma parte del módulo de Programación de Videojuegos V2 de la UVEG. La idea fue crear un juego en 2D inspirado en Oaxaca, en el que un alebrije recorre el escenario y recoge tres gemas para alcanzar 30 puntos.
 
-## Controles
+El juego está desarrollado en Unity y puede ejecutarse en un navegador mediante su versión WebGL.
 
-- A/D o flechas: desplazamiento.
-- Espacio: salto.
-- Reiniciar: volver a comenzar.
+## Cómo jugar
 
-Recoge las tres gemas del recorrido para conseguir 30 puntos.
+Usa A y D o las flechas para desplazarte, la barra espaciadora para saltar y el botón Reiniciar para comenzar otra partida.
 
-**Desarrollador:** Gerardo Zapien Cruz.
-
-## Plataforma
-
-Compilación WebGL de Unity, preparada para distribuirse mediante GitHub Pages.
+Gerardo Zapien Cruz
